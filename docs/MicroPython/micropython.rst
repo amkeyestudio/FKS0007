@@ -56,7 +56,7 @@ Download code file
 .. toctree::
     :maxdepth: 1
 	
-    MicroPython扩展教程/AI摄像头教程_en
-    MicroPython扩展教程/手柄教程_en
+    MicroPythonExtensionTutorial/TinyVisionTutorial
+    MicroPythonExtensionTutorial/ControllerTutorial
 	
 	

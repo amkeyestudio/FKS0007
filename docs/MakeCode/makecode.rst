@@ -63,8 +63,8 @@ In Part 2: Micro:bit Project, we will only cover the use of the Micro:bit mainbo
 .. toctree::
     :maxdepth: 1
 
-    MakeCode扩展教程/AI摄像头教程_en
-    MakeCode扩展教程/手柄教程_en
+    MakeCodeExtensionTutorial/TinyVisionTutorial
+    MakeCodeExtensionTutorial/ControllerTutorial
 
 
 
