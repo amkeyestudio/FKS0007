@@ -1,10 +1,24 @@
 # Gamepad Control Car Extension
 
+![FKS0007](./media/FKS0007.jpg)
+
 ## Download code file
 
 <span style="color:red;font-size:25px;">Please note that you need to click here to download the code materials for the extension tutorial!!</span>
 
 [Click to download](./ControllerExtensionTutorialCode.zip)
+
+
+
+## Assemble
+
+![image-20260722103621752](./media/image-20260722103621752.png)
+
+![image-20260722103629355](./media/image-20260722103629355.png)
+
+
+
+![image-20260722103638398](./media/image-20260722103638398.png)
 
 
 
@@ -68,7 +82,7 @@ Gamepad MakeCode extension library link: https://github.com/keyestudio2019/KEYES
 
 ------------------------
 
-**完整代码：**
+**Code：**
 
 ![M7](./media/M7.png)
 

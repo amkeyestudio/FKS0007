@@ -8,7 +8,15 @@
 
 [Click to download](./TinyVisionExtendedTutorialCode.zip)
 
+## Assemble
 
+![85e334e50948a93834d5027bcbcf4c98](./media/85e334e50948a93834d5027bcbcf4c98.jpg)
+
+![c7e3d391c607e3a9b05adf9148c63d97](./media/c7e3d391c607e3a9b05adf9148c63d97.jpg)
+
+![8ad4d765dfcc537f679f0863e70d70f6](./media/8ad4d765dfcc537f679f0863e70d70f6.jpg)
+
+![8e617f66219d473219f1a424f5233fcc](./media/8e617f66219d473219f1a424f5233fcc.JPG)
 
 ## 1. Overview
 
@@ -161,7 +169,6 @@ The TinyVision AI camera recognizes faces. The Micro:bit car then reads the face
 **Before uploading the code, you need to upload the TinyVision library file to the Micro:bit development board!**
 
 ```
-```python
 from microbit import *
 from aicam import AiCam     # Import AI camera library
 import music

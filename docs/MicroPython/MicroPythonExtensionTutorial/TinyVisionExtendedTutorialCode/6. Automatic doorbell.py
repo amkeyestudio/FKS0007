@@ -1,4 +1,3 @@
-```python
 from microbit import *
 from aicam import AiCam     # Import AI camera library
 import music

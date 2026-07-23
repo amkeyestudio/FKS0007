@@ -1,6 +1,6 @@
 # Gamepad Control Car Extension
 
-
+![FKS0007](./media/FKS0007.jpg)
 
 ## Download code file
 
@@ -9,6 +9,16 @@
 [Click to download](./ControllerExtensionTutorialCode.zip)
 
 
+
+## Assemble
+
+![image-20260722103621752](./media/image-20260722103621752.png)
+
+![image-20260722103629355](./media/image-20260722103629355.png)
+
+
+
+![image-20260722103638398](./media/image-20260722103638398.png)
 
 ## 1. Extension Introduction
 
@@ -133,7 +143,6 @@ while True:
 
 **Before uploading the code, add the mini car library file to the Microbit development board!!**
 
-```python
 ```python
 from microbit import *
 from keyes_MiniCar import *   # Import smart car control library

@@ -1,12 +1,20 @@
 # TinyVision AI Camera Expansion Tutorial
 
-
-
 ## Download code file
 
 <span style="color:red;font-size:25px;">Please note that you need to click here to download the code materials for the extension tutorial!!</span>
 
 [Click to download](./TinyVisionExtendedTutorialCode.zip)
+
+## Assemble
+
+![85e334e50948a93834d5027bcbcf4c98](./media/85e334e50948a93834d5027bcbcf4c98.jpg)
+
+![c7e3d391c607e3a9b05adf9148c63d97](./media/c7e3d391c607e3a9b05adf9148c63d97.jpg)
+
+![8ad4d765dfcc537f679f0863e70d70f6](./media/8ad4d765dfcc537f679f0863e70d70f6.jpg)
+
+![8e617f66219d473219f1a424f5233fcc](./media/8e617f66219d473219f1a424f5233fcc.JPG)
 
 ## 1. Overview
 
