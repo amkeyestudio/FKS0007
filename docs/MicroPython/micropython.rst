@@ -49,6 +49,8 @@ Download code file
     3.3 Light Tracking Smart Car
     3.4 Line Tracking Smart Car
     3.5 Ultrasonic Following and Obstacle Avoidance
+    3.6 Touch Logo Gripper
+    3.7 Shooting Car
 	
 4. Extended Tutorial
 ------------------------

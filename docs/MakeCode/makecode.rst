@@ -56,6 +56,8 @@ In Part 2: Micro:bit Project, we will only cover the use of the Micro:bit mainbo
     3.11 IR Remote Control Robot Car
     3.12 Install Bluetooth APP and Read Bluetooth Data
     3.13 Multi-purpose Smart Car
+    3.14 Logo Touch Servo Control (V2 only)
+    3.15 Auto Penalty Kick
 	
 4. Extended Tutorial
 ------------------------------------
