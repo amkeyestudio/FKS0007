@@ -24,7 +24,7 @@
   <line class="edge" x1="380" y1="68" x2="380" y2="95"/>
 
   <rect class="proc" x="265" y="95" width="230" height="66" rx="8"/>
-  <text class="t" x="380" y="122" text-anchor="middle">Init: servo 100° (ON)</text>
+  <text class="t" x="380" y="122" text-anchor="middle">Init: servo 100° (open)</text>
   <text class="t" x="380" y="146" text-anchor="middle">show happy icon</text>
 
   <line class="edge" x1="380" y1="161" x2="380" y2="190"/>
@@ -35,7 +35,7 @@
   <line class="edge" x1="380" y1="242" x2="380" y2="274"/>
 
   <polygon class="dec" points="380,274 515,332 380,390 245,332"/>
-  <text class="t" x="380" y="330" text-anchor="middle" font-weight="bold">Currently ON?</text>
+  <text class="t" x="380" y="330" text-anchor="middle" font-weight="bold">Currently open?</text>
   <text class="t" x="380" y="350" text-anchor="middle" font-size="12">(state = 1)</text>
 
   <line class="edge" x1="300" y1="372" x2="170" y2="430"/>
@@ -45,12 +45,12 @@
   <text class="lbl" x="548" y="392" text-anchor="middle">No</text>
 
   <rect class="no" x="55" y="430" width="230" height="64" rx="8"/>
-  <text class="t" x="170" y="452" text-anchor="middle">Turn OFF</text>
-  <text class="t" x="170" y="474" text-anchor="middle">servo 50° · state = 0</text>
+  <text class="t" x="170" y="452" text-anchor="middle">Close servo (50°)</text>
+  <text class="t" x="170" y="474" text-anchor="middle">state = 0</text>
 
   <rect class="ok" x="495" y="430" width="230" height="64" rx="8"/>
-  <text class="t" x="610" y="452" text-anchor="middle">Turn ON</text>
-  <text class="t" x="610" y="474" text-anchor="middle">servo 100° · state = 1</text>
+  <text class="t" x="610" y="452" text-anchor="middle">Open servo (100°)</text>
+  <text class="t" x="610" y="474" text-anchor="middle">state = 1</text>
 
   <path class="edge2" d="M610 494 L610 516 L380 516"/>
   <path class="edge" d="M170 494 L170 516 L380 516 L380 536"/>

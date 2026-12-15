@@ -56,12 +56,12 @@
   <text class="lbl" x="650" y="505" text-anchor="middle">No</text>
 
   <rect class="no" x="95" y="540" width="250" height="64" rx="8"/>
-  <text class="t" x="220" y="564" text-anchor="middle">Turn OFF (close)</text>
-  <text class="t" x="220" y="586" text-anchor="middle">angle 50° · state = 0</text>
+  <text class="t" x="220" y="564" text-anchor="middle">Close servo (50°)</text>
+  <text class="t" x="220" y="586" text-anchor="middle">state = 0</text>
 
   <rect class="ok" x="595" y="540" width="250" height="64" rx="8"/>
-  <text class="t" x="720" y="564" text-anchor="middle">Turn ON (open)</text>
-  <text class="t" x="720" y="586" text-anchor="middle">angle 100° · state = 1</text>
+  <text class="t" x="720" y="564" text-anchor="middle">Open servo (100°)</text>
+  <text class="t" x="720" y="586" text-anchor="middle">state = 1</text>
 
   <path class="edge2" d="M720 604 L720 630 L470 630"/>
   <path class="edge" d="M220 604 L220 630 L470 630 L470 648"/>

@@ -51,7 +51,7 @@ def m2_stop():
 while True:
     # ---------- Button A: Auto Shoot ----------
     if button_a.is_pressed():
-        # Open the gripper
+        # Open the claw
         car.angle(100)
         sleep(gripperWait)
 
@@ -63,11 +63,11 @@ while True:
         m2_stop()
         sleep(200)
 
-        # Close the gripper (shoot)
+        # Close the claw (shoot)
         car.angle(50)
         sleep(gripperWait)
 
-        # Open the gripper again
+        # Open the claw again
         car.angle(100)
         sleep(gripperWait)
 
@@ -83,7 +83,7 @@ while True:
         while button_a.is_pressed():
             sleep(50)
 
-    # ---------- Button B: Toggle Gripper ----------
+    # ---------- Button B: Toggle Claw ----------
     if button_b.is_pressed():
         if state == 0:
             state = 1
