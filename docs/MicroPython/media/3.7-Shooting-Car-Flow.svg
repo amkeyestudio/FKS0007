@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 900" font-family="Segoe UI, Arial, sans-serif" font-size="15">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b6470"/>
+    </marker>
+    <style>
+      .proc { fill:#eaf2fb; stroke:#2e6da4; stroke-width:2; }
+      .term { fill:#1f4e79; stroke:#163b5c; stroke-width:2; }
+      .dec  { fill:#fff4cc; stroke:#d9a400; stroke-width:2; }
+      .ok   { fill:#e6f4ea; stroke:#34a853; stroke-width:2; }
+      .no   { fill:#fdecea; stroke:#ea4335; stroke-width:2; }
+      .edge { fill:none; stroke:#5b6470; stroke-width:2; marker-end:url(#arw); }
+      .edge2{ fill:none; stroke:#5b6470; stroke-width:2; }
+      .lbl  { fill:#c0392b; font-weight:bold; font-size:14px; }
+      .note { fill:#c0392b; font-size:13px; }
+      .t    { fill:#1a2b3c; }
+      .tw   { fill:#ffffff; font-weight:bold; }
+      .stp  { fill:#1a2b3c; font-size:13px; }
+    </style>
+  </defs>
+
+  <ellipse class="term" cx="520" cy="42" rx="58" ry="26"/>
+  <text class="tw" x="520" y="48" text-anchor="middle">Start</text>
+
+  <line class="edge" x1="520" y1="68" x2="520" y2="95"/>
+
+  <rect class="proc" x="350" y="95" width="340" height="76" rx="8"/>
+  <text class="t" x="520" y="119" text-anchor="middle">Init: car = MiniCar(), state = 0</text>
+  <text class="t" x="520" y="139" text-anchor="middle">driveSpeed 70, fwd 500, back 650</text>
+  <text class="t" x="520" y="159" text-anchor="middle">servo(pin2), angle(50°)</text>
+
+  <line class="edge" x1="520" y1="171" x2="520" y2="200"/>
+
+  <rect class="proc" x="410" y="200" width="220" height="52" rx="8"/>
+  <text class="t" x="520" y="232" text-anchor="middle">while True:</text>
+
+  <path class="edge2" d="M520 252 L520 278"/>
+  <path class="edge2" d="M250 278 L790 278"/>
+  <line class="edge" x1="250" y1="278" x2="250" y2="315"/>
+  <line class="edge" x1="790" y1="278" x2="790" y2="315"/>
+
+  <text class="lbl" x="185" y="300" text-anchor="middle">Button A</text>
+  <text class="lbl" x="790" y="300" text-anchor="middle">Button B</text>
+
+  <polygon class="dec" points="250,315 385,370 250,425 115,370"/>
+  <text class="t" x="250" y="375" text-anchor="middle" font-size="14" font-weight="bold">button_a.pressed?</text>
+  <text class="lbl" x="250" y="438" text-anchor="middle">Yes</text>
+
+  <rect class="proc" x="110" y="442" width="280" height="42" rx="8"/>
+  <text class="stp" x="250" y="469" text-anchor="middle">1. angle 100° open, wait</text>
+  <line class="edge" x1="250" y1="484" x2="250" y2="492"/>
+
+  <rect class="proc" x="110" y="492" width="280" height="42" rx="8"/>
+  <text class="stp" x="250" y="519" text-anchor="middle">2. m1/m2 forward 500 ms</text>
+  <line class="edge" x1="250" y1="534" x2="250" y2="542"/>
+
+  <rect class="proc" x="110" y="542" width="280" height="42" rx="8"/>
+  <text class="stp" x="250" y="569" text-anchor="middle">3. m1/m2 stop, pause 200 ms</text>
+  <line class="edge" x1="250" y1="584" x2="250" y2="592"/>
+
+  <rect class="proc" x="110" y="592" width="280" height="42" rx="8"/>
+  <text class="stp" x="250" y="619" text-anchor="middle">4. angle 50° (shoot), wait</text>
+  <line class="edge" x1="250" y1="634" x2="250" y2="642"/>
+
+  <rect class="proc" x="110" y="642" width="280" height="42" rx="8"/>
+  <text class="stp" x="250" y="669" text-anchor="middle">5. angle 100° open again</text>
+  <line class="edge" x1="250" y1="684" x2="250" y2="692"/>
+
+  <rect class="proc" x="110" y="692" width="280" height="42" rx="8"/>
+  <text class="stp" x="250" y="719" text-anchor="middle">6. m1/m2 backward 650 ms</text>
+  <line class="edge" x1="250" y1="734" x2="250" y2="742"/>
+
+  <rect class="proc" x="110" y="742" width="280" height="42" rx="8"/>
+  <text class="stp" x="250" y="769" text-anchor="middle">7. m1/m2 stop, pause 200 ms</text>
+  <line class="edge" x1="250" y1="784" x2="250" y2="792"/>
+
+  <rect class="proc" x="110" y="792" width="280" height="42" rx="8"/>
+  <text class="stp" x="250" y="819" text-anchor="middle">wait for button release</text>
+
+  <path class="edge" d="M250 834 L25 834 L25 226 L410 226"/>
+
+  <polygon class="dec" points="790,315 920,370 790,425 660,370"/>
+  <text class="t" x="790" y="367" text-anchor="middle" font-weight="bold">Claw open now?</text>
+  <text class="t" x="790" y="387" text-anchor="middle" font-size="12">(state = 1)</text>
+
+  <line class="edge" x1="710" y1="400" x2="700" y2="470"/>
+  <text class="lbl" x="672" y="440" text-anchor="middle">Yes</text>
+
+  <line class="edge" x1="870" y1="400" x2="890" y2="470"/>
+  <text class="lbl" x="918" y="440" text-anchor="middle">No</text>
+
+  <rect class="no" x="595" y="470" width="190" height="60" rx="8"/>
+  <text class="t" x="690" y="493" text-anchor="middle">Close claw</text>
+  <text class="t" x="690" y="514" text-anchor="middle">50° · state = 0</text>
+
+  <rect class="ok" x="805" y="470" width="190" height="60" rx="8"/>
+  <text class="t" x="900" y="493" text-anchor="middle">Open claw</text>
+  <text class="t" x="900" y="514" text-anchor="middle">100° · state = 1</text>
+
+  <path class="edge2" d="M690 530 L690 552 L900 552 L900 530"/>
+  <path class="edge" d="M900 552 L1015 552 L1015 226 L630 226"/>
+
+  <text class="note" x="520" y="872" text-anchor="middle">each loop ends with sleep(20 ms)</text>
+</svg>

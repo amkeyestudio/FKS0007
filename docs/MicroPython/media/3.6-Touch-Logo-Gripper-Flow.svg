@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 900" font-family="Segoe UI, Arial, sans-serif" font-size="15">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b6470"/>
+    </marker>
+    <style>
+      .proc { fill:#eaf2fb; stroke:#2e6da4; stroke-width:2; }
+      .term { fill:#1f4e79; stroke:#163b5c; stroke-width:2; }
+      .dec  { fill:#fff4cc; stroke:#d9a400; stroke-width:2; }
+      .ok   { fill:#e6f4ea; stroke:#34a853; stroke-width:2; }
+      .no   { fill:#fdecea; stroke:#ea4335; stroke-width:2; }
+      .edge { fill:none; stroke:#5b6470; stroke-width:2; marker-end:url(#arw); }
+      .edge2{ fill:none; stroke:#5b6470; stroke-width:2; }
+      .lbl  { fill:#c0392b; font-weight:bold; font-size:14px; }
+      .t    { fill:#1a2b3c; }
+      .tw   { fill:#ffffff; font-weight:bold; }
+    </style>
+  </defs>
+
+  <ellipse class="term" cx="470" cy="42" rx="58" ry="26"/>
+  <text class="tw" x="470" y="48" text-anchor="middle">Start</text>
+
+  <line class="edge" x1="470" y1="68" x2="470" y2="95"/>
+
+  <rect class="proc" x="320" y="95" width="300" height="80" rx="8"/>
+  <text class="t" x="470" y="120" text-anchor="middle">Init: car = MiniCar()</text>
+  <text class="t" x="470" y="140" text-anchor="middle">servo(pin2), angle(100°)</text>
+  <text class="t" x="470" y="160" text-anchor="middle">show HAPPY, sleep 1000, clear</text>
+
+  <line class="edge" x1="470" y1="175" x2="470" y2="200"/>
+
+  <rect class="proc" x="350" y="200" width="240" height="52" rx="8"/>
+  <text class="t" x="470" y="232" text-anchor="middle">while True:</text>
+
+  <line class="edge" x1="470" y1="252" x2="470" y2="262"/>
+
+  <polygon class="dec" points="470,262 620,310 470,358 320,310"/>
+  <text class="t" x="470" y="315" text-anchor="middle" font-size="14" font-weight="bold">pin_logo.is_touched()?</text>
+
+  <line class="edge" x1="620" y1="310" x2="770" y2="310"/>
+  <text class="lbl" x="695" y="298" text-anchor="middle">No</text>
+  <rect class="proc" x="770" y="284" width="120" height="52" rx="8"/>
+  <text class="t" x="830" y="315" text-anchor="middle">sleep 20 ms</text>
+
+  <line class="edge" x1="470" y1="358" x2="470" y2="392"/>
+  <text class="lbl" x="510" y="380" text-anchor="middle">Yes</text>
+
+  <polygon class="dec" points="470,392 600,445 470,498 340,445"/>
+  <text class="t" x="470" y="440" text-anchor="middle" font-weight="bold">Currently open?</text>
+  <text class="t" x="470" y="460" text-anchor="middle" font-size="12">(state = 1)</text>
+
+  <line class="edge" x1="400" y1="478" x2="220" y2="540"/>
+  <text class="lbl" x="290" y="505" text-anchor="middle">Yes</text>
+
+  <line class="edge" x1="540" y1="478" x2="720" y2="540"/>
+  <text class="lbl" x="650" y="505" text-anchor="middle">No</text>
+
+  <rect class="no" x="95" y="540" width="250" height="64" rx="8"/>
+  <text class="t" x="220" y="564" text-anchor="middle">Turn OFF (close)</text>
+  <text class="t" x="220" y="586" text-anchor="middle">angle 50° · state = 0</text>
+
+  <rect class="ok" x="595" y="540" width="250" height="64" rx="8"/>
+  <text class="t" x="720" y="564" text-anchor="middle">Turn ON (open)</text>
+  <text class="t" x="720" y="586" text-anchor="middle">angle 100° · state = 1</text>
+
+  <path class="edge2" d="M720 604 L720 630 L470 630"/>
+  <path class="edge" d="M220 604 L220 630 L470 630 L470 648"/>
+
+  <rect class="proc" x="390" y="648" width="160" height="46" rx="8"/>
+  <text class="t" x="470" y="676" text-anchor="middle">sleep 300 ms</text>
+
+  <line class="edge" x1="470" y1="694" x2="470" y2="712"/>
+
+  <rect class="proc" x="350" y="712" width="240" height="46" rx="8"/>
+  <text class="t" x="470" y="740" text-anchor="middle">music.play(BA_DING)</text>
+
+  <line class="edge" x1="470" y1="758" x2="470" y2="776"/>
+
+  <rect class="proc" x="340" y="776" width="260" height="46" rx="8"/>
+  <text class="t" x="470" y="804" text-anchor="middle">debounce: wait release</text>
+
+  <path class="edge" d="M340 799 L40 799 L40 226 L350 226"/>
+  <path class="edge" d="M890 310 L915 310 L915 226 L590 226"/>
+</svg>
