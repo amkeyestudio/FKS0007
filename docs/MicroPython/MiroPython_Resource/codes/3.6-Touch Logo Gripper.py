@@ -14,7 +14,6 @@ car.servo(pin2)
 car.angle(100)
 display.show(Image.HAPPY)
 sleep(1000)
-display.clear()
 
 while True:
     # Listen for Logo touch event (micro:bit V2 only)
