@@ -58,6 +58,7 @@ In Part 2: Micro:bit Project, we will only cover the use of the Micro:bit mainbo
     3.13 Multi-purpose Smart Car
     3.14 Logo Touch Servo Control (V2 only)
     3.15 Auto Penalty Kick
+    3.16 IR Remote Carrying Robot
 	
 4. Extended Tutorial
 ------------------------------------
